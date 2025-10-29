@@ -1,0 +1,106 @@
+body {
+  background: #f8fafc;
+}
+
+.login-card {
+  max-width: 340px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(60, 72, 102, 0.16);
+  padding: 34px 28px;
+  display: flex;
+  color: #222;
+  flex-direction: column;
+  align-items: center;
+}
+.login-logo {
+  margin-bottom: 18px;
+}
+.login-title {
+  font-size: 1.34rem;
+  margin-bottom: 6px;
+  font-weight: 600;
+  text-align: center;
+}
+.login-subtitle {
+  color: #7e8ba2;
+  font-size: 0.97rem;
+  margin-bottom: 24px;
+  text-align: center;
+}
+.role-select {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 22px;
+  width: 100%;
+  justify-content: center;
+  color: #222;
+}
+.role-btn {
+  background: #f1f5f9;
+  border: 2px solid #e5e7eb;
+  color: black;
+  border-radius: 12px;
+  padding: 12px 22px;
+  font-size: 1rem;
+  cursor: pointer;
+  outline: none;
+  transition: border 0.17s, background 0.17s;
+}
+.role-btn.selected {
+  background: #eff6ff;
+  border-color: #3b82f6;
+  color: #2563eb;
+  box-shadow: 0 0 0 2px #c7d8f8;
+}
+
+.login-form {
+  width: 100%;
+}
+.login-form label {
+  display: block;
+  margin-bottom: 11px;
+  font-weight: 500;
+  color: #1e293b;
+}
+.login-form input {
+  width: 100%;
+  background: #f1f5f9;
+  border: 1px solid #e5e7eb;
+  color: black;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  padding: 10px;
+  font-size: 1rem;
+}
+.login-btn {
+  width: 100%;
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 0;
+  font-size: 1.1rem;
+  margin: 14px 0 7px;
+  /* font-weight: 600; */
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+.login-btn:disabled {
+  background: #93c5fd;
+  cursor: not-allowed;
+}
+.forgot-password {
+  text-align: center;
+  margin-top: 5px;
+}
+.forgot-password a {
+  color: #2563eb;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+.forgot-password a:hover {
+  text-decoration: underline;
+}
